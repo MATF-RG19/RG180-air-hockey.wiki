@@ -1,0 +1,1 @@
+Dodata je implementacija terena, implementirano je pomeranje kamere, ispis trenutnog rezultata, ispisivanje pobednika, odredjeni bagovi ispravljeni. Sklono daljim izmenama.
