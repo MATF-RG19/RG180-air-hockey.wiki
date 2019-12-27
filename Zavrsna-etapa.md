@@ -1,0 +1,1 @@
+Odredjeni parametri izmenjeni, projekat zavrsen.
